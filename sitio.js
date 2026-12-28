@@ -102,7 +102,7 @@ $('taxNote').onclick=()=>feedback('Distribución',+$('focus').value)
 
 function node(parent,tag,content){const el=document.createElement(tag);el.textContent=content;parent.append(el);return el}
 // Activar solamente después de abrir la recepción del formulario en Google.
-const acceptingFeedback=false;
+const acceptingFeedback=true;
 const responseForm='https://docs.google.com/forms/d/e/1FAIpQLScO_p4ynNiK8IYp7vC9uCb8rZkyMcPnvZyMzSDeDTxjadFiyA/viewform';
 const fields={"topic":617332054,"taxon":818106608,"lineage":844960609,"region":1341987181,"decision":1122329060,"proposal":1137666521,"context":200955151};
 let commentContext='';

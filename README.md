@@ -12,7 +12,7 @@ Se combinaron 370.180 registros de veredas de 2017–18 y 51.502 registros de es
 
 Para abrir una copia local, descargá y descomprimí el proyecto completo y abrí `index.html` en tu navegador. Conservá las subcarpetas y los nombres de los archivos. El mapa, las fichas y los escenarios funcionan sin conexión. Para seguir enlaces a fuentes externas necesitás internet.
 
-GitHub Pages puede servir el contenido directamente desde la raíz de la rama principal. La copia de lectura funciona sin compilación, credenciales ni servicios de ChatGPT. La recepción de aportes a través de Google Forms está preparada y permanece cerrada. El sitio permite copiar o descargar un borrador local. Al habilitar el formulario, los enlaces completarán el tema y el contexto científico. El comentario y los datos de contacto se ingresarán en el formulario y permanecerán fuera del repositorio.
+La copia de lectura funciona sin compilación, credenciales ni servicios de ChatGPT. Al hacer clic en **Comentar**, se puede revisar el contexto antes de continuar en Google Forms. El nombre y el correo son opcionales. Las respuestas se guardan de manera privada, fuera del repositorio. Los borradores locales se pueden copiar o descargar sin enviarlos.
 
 ## Datos y reproducción
 
