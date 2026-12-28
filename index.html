@@ -1,0 +1,340 @@
+<!doctype html><html lang="es-AR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbolado porteño · El origen de los árboles de Buenos Aires</title>
+<meta name="description" content="Un mapa de las distribuciones nativas del arbolado de veredas y espacios verdes de Buenos Aires. Estudio de Martín Oesterheld sobre biogeografía urbana e investigación con IA.">
+<link rel="icon" href="./favicon.svg">
+<link rel="preload" href="./newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./jacarandas.webp" as="image">
+<link href="./base.css" rel="stylesheet"><link href="./estudio.css?v=7" rel="stylesheet">
+<script src="./atlas.js?v=5" defer></script><script src="./sitio.js?v=28" defer></script>
+
+<link rel="stylesheet" href="./robustez.css?v=6"><script defer src="./hipotesis.js?v=5"></script><script defer src="./robustez.js?v=5"></script>
+
+<link href="./portada.css?v=6" rel="stylesheet">
+</head><body>
+<a class="skip" href="#mapa">Ir al mapa</a>
+<div class="mast"><div class="bound headin">
+<a class="brand" href="#inicio"><svg viewBox="0 0 42 46" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M6 43Q19 31 26 12M22 20C18 11 25 5 34 2C34 10 31 18 22 20ZM15 31Q2 27 5 13Q17 18 15 31ZM15 33Q24 20 38 24Q31 37 15 33Z"/></g></svg>Arbolado porteño</a>
+<button class="menub" aria-label="Menú de navegación" aria-expanded="false" aria-controls="menu" id="menuToggle"><svg viewBox="0 0 24 24"><path d="M2 5H22M2 12H22M2 19H22" stroke="currentColor" stroke-width="1.8"/></svg></button>
+<div class="links" id="menu"><a href="#mapa">Mapa</a><a href="#especies">Especies</a><a href="#metodos">Métodos</a><a href="#robustez">Robustez</a><a href="#escala">Escala local</a><a href="#ia">Investigar con IA</a><a href="#datos">Datos</a></div>
+
+<button class="action" data-contrib="Comentario general"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.4 7.9L3 21l1.5-4.5A9 9 0 1 1 21 11.5ZM8 10h8M8 14h5"/></svg>Comentar</button>
+</div></div>
+<main id="top">
+<div id="home" class="screen">
+<section class="hero"><div class="bound">
+<div class="eyebrow">Prepublicación &nbsp; / &nbsp; Ecología urbana</div>
+<h1>¿De dónde vienen los <br>árboles de <em>Buenos Aires?</em></h1>
+<p>Un mapa de las regiones del mundo donde crecen naturalmente las especies que vemos en las veredas, plazas y parques porteños.</p>
+<div class="calls"><a class="action lime" href="#mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2 12h20M12 2.5Q3 12 12 21.5Q21 12 12 2.5Z"/></svg>Explorar el mapa</a><a class="action glass" href="#ia">Investigar con IA</a></div>
+</div><a class="credit" href="#creditos">Jacarandás en Av. del Libertador · Buenos Aires</a></section>
+<div class="ribbon"><div class="bound facts">
+<div><strong>421.682</strong><span>árboles <br>censados</span></div>
+
+<div><strong>91,1 %</strong><span>del arbolado <br>representado</span></div>
+<div><strong>846</strong><span>ecorregiones <br>del mundo</span></div>
+</div></div>
+<div class="bound" id="mapa">
+<div id="homeMap"><div id="mapFrame"><div class="maphead"><div><div class="kicker" id="mapKicker">Mapa interactivo</div><h2>La geografía del arbolado porteño</h2></div><div class="tools"><select id="scope" aria-label="Elegir una especie o grupo"></select></div></div>
+<p class="maplead">¿Qué proporción de los árboles de Buenos Aires son nativos de cada ecorregión del mundo? Depende de si mirás el conjunto, las veredas o los espacios verdes. También depende de decisiones metodológicas que podés explorar en la sección <a href="#robustez">Robustez</a>.</p>
+<div class="datasets"><div id="samples" role="group" aria-label="Inventario"><button data-sample="n" aria-pressed="true">Todo</button><button data-sample="v" aria-pressed="false">Veredas</button><button data-sample="ev" aria-pressed="false">Espacios verdes</button></div><div id="universe"></div></div>
+<div id="options" hidden><h3>¿Qué supuesto querés probar?</h3><nav><button data-m="0" class="on">Criterio principal</button><button data-m="1">Incluir dudosas</button><button data-m="3">Espacios verdes menos veredas</button><button data-m="4">Solo híbridos</button><button data-m="5">Contraste de herbario</button></nav><p id="modeHelp"></p><div class="bar" id="bar">
+<label><input type="checkbox" id="hyb" checked> Incluir híbridos</label>
+<label>Plátano <select id="plane" aria-label="Pesos del plátano"><option value="50">50 / 50</option><option value="75">75 / 25</option><option value="25">25 / 75</option></select></label>
+<label>Tilo <select id="lime" aria-label="Pesos del tilo"><option value="50">50 / 50</option><option value="75">75 / 25</option><option value="25">25 / 75</option></select></label>
+<label><input type="checkbox" id="ash"> Sin <i>F. pennsylvanica</i></label>
+<label><input type="checkbox" id="only"> Solo distribución nativa cartografiada (A)</label>
+<label><input type="checkbox" id="omit"> Sin <i>Eucalyptus</i> sp.</label><label><input type="checkbox" id="base51"> Solo los 51 taxones del panel</label><button id="resetAll">Restablecer</button></div>
+<div class="sub muted" style="margin-top:6px">En plátano y tilo, el primer número es el porcentaje del progenitor norteamericano. El limonero conserva la proporción 50 / 25 / 25. <a href="#metodos">Ver métodos</a></div>
+</div>
+<div id="compare" hidden><div id="summary" aria-live="polite"></div><div class="seg" role="group" aria-label="Vista del mapa"><button data-view="scenario">Escenario</button><button data-view="base">Referencia</button><button data-view="diff">Diferencia</button></div></div>
+<div class="line" id="viewbar"><p id="question"></p><button id="export">Descargar vista CSV</button></div>
+<article><div id="left"><div id="stage"><svg viewBox="0 0 1800 880" role="img" aria-label="Mapa mundial en proyección Equal Earth. El selector permite consultar cada ecorregión."><g id="world"><path id="coast" class="coast" aria-hidden="true" pointer-events="none"/><g id="land"></g><g id="marker" transform="translate(633.2 664.4)" pointer-events="none"><circle r="6.5" fill="#bd3423" stroke="white" stroke-width="2.4"/><text x="12" y="9" font-size="21" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" fill="#512c25">CABA</text></g></g></svg><div class="controls"><button id="plus" aria-label="Acercar">+</button><button id="minus" aria-label="Alejar">−</button><button id="reset">Mundo</button></div><div id="pop"></div></div><div id="key"></div></div>
+
+<div id="panel"><div class="line"><b id="pInfo">Región</b><button id="clear" class="correct" hidden>Quitar selección</button></div><label class="cap" for="region">Ecorregión · RESOLVE 2017</label><select id="region"></select><h2 id="title"></h2><div id="score" class="big" aria-live="polite"></div><p id="stat"></p><div id="compRegion" hidden></div><div class="row"><small id="caption">Aportes</small><small id="unit">Del total</small></div><div id="species"></div><p id="advice"></p><button class="correct" id="regNote">Comentar esta ecorregión</button></div></article>
+</div></div>
+<p class="note">El color abarca toda la ecorregión aunque una especie crezca naturalmente solo en parte de ella. Una misma especie puede aparecer en varias regiones, por lo que los porcentajes no se suman.</p>
+<div class="moreMap"><a href="#robustez">¿Cuánto dependen los resultados de los supuestos? <b>Explorar escenarios →</b></a><a href="#escala">¿Qué especies crecían aquí antes de la ciudad? <b>Escala local · Buenos Aires antes de las veredas →</b></a></div>
+<section class="findings" id="resultados" aria-labelledby="resultTitle">
+<div class="kicker">Resultados</div>
+<h2 id="resultTitle">Unas pocas especies cambian el mapa</h2>
+<p class="resultLead">En siete ecorregiones del este de Norteamérica coinciden especies y linajes que representan casi la mitad de los árboles de las veredas porteñas. En los espacios verdes, el máximo se desplaza a Sudamérica y apenas supera el 15 %. ¿Qué especies explican esas diferencias?</p>
+<div class="chartHint">Cada barra muestra el porcentaje de árboles del inventario correspondiente. Elegí una barra para ver esa ecorregión en el mapa.</div>
+<div class="resultList">
+<section class="resultPair">
+<div><h3>El peso del fresno en las veredas</h3>
+<p>En el conjunto de la ciudad, las 38 ecorregiones que superan el 20 % coinciden exactamente con las que atribuimos al fresno <i>Fraxinus pennsylvanica</i>. Esta especie representa el <b>36,09 %</b> de los árboles de vereda y el <b>4,21 %</b> de los de espacios verdes.</p></div>
+<div class="pairPlot" data-area="329" data-label="Bosques mixtos de los Apalaches"></div>
+</section>
+<section class="resultPair">
+<div><h3>Cuatro especies del este de Asia</h3>
+<p>El ficus, el ligustro, el paraíso y el crespón coinciden en la meseta de Guizhou, en China. Juntos explican <b>16,72</b> de los <b>19,23</b> puntos porcentuales que alcanza esa ecorregión al reunir ambos inventarios.</p></div>
+<div class="pairPlot" data-area="642" data-label="Bosques de la meseta de Guizhou"></div>
+</section>
+<section class="resultPair">
+<div><h3>Tipas y jacarandás en plazas y parques</h3>
+<p>Las Yungas australes y los bosques secos montanos de Bolivia comparten el máximo en espacios verdes. De las cinco especies que aportan a esas regiones, solo dos, la tipa y el jacarandá, reúnen el <b>14,15 %</b> de los árboles de espacios verdes.</p></div>
+<div class="pairPlot" data-area="504" data-label="Yungas australes"></div>
+</section>
+<section class="resultPair">
+<div><h3>La huella australiana de los eucaliptos</h3>
+<p>En el este de Australia coinciden el paraíso, la casuarina y los eucaliptos. Los <b>4.054</b> eucaliptos sin identificar a nivel de especie en los espacios verdes explican por sí solos más de la mitad del aporte de esa región. <a href="#eucaliptos">Cómo los ubicamos</a>.</p></div>
+<div class="pairPlot" data-area="168" data-label="Bosques templados del este de Australia"></div>
+</section>
+</div>
+<p class="note">Las veredas se relevaron en 2017–18 y los espacios verdes en 2011. La comparación combina diferencias entre ambientes y fechas. El análisis cubre el 93,30 % de los árboles de vereda y el 75,21 % de los de espacios verdes. <a href="#universo">Cómo se combinaron los inventarios</a>.</p>
+</section>
+</div>
+<section class="bridge"><div class="bound"><div class="eyebrow">El otro objeto de estudio</div><h2>¿Cómo se investiga con IA?</h2><p>El mapa empezó con una pregunta sobre árboles porteños, pero también fue un ensayo sobre cómo trabajar con una inteligencia artificial en un campo ajeno a la especialidad del investigador.</p><a class="action lime" href="#ia">Leer el cuaderno de investigación</a></div></section>
+</div>
+<section class="bound screen subpage" id="especies" hidden><div class="kicker">Mosaico · Veredas y espacios verdes</div><h1>Especies e híbridos</h1>
+<p class="lead">Las 51 especies e híbridos más abundantes reúnen 379.566 ejemplares. El análisis especial de los eucaliptos agrega 11 especies identificadas y un grupo indeterminado. En conjunto representan 384.124 árboles.</p>
+<div class="search"><input id="findTax" placeholder="Buscar por nombre común o científico" type="search" aria-label="Buscar especie"><span id="matches"></span></div>
+<p class="note">Elegí un nombre para consultar su distribución y sus fuentes. El orden corresponde a la abundancia en el mosaico. Las dos últimas columnas cuentan ecorregiones con aporte.</p>
+<div class="wrap"><table id="t32"><thead><tr><th>Puesto · Taxón</th><th>Veredas</th><th>Espacios verdes</th><th>Mosaico</th><th>% del total</th><th>Principal</th><th>Incluir dudosas</th></tr></thead><tbody></tbody></table></div></section>
+<section id="ficha" class="bound screen subpage" hidden><div class="kicker">Ficha de distribución · Mosaico</div><div class="block" id="review"><div class="bar"><select id="focus" aria-label="Ficha del taxón"></select><button id="isolate">Ver en el mapa</button><a class="anchor" href="#especies">Volver a la lista</a></div>
+<div id="fichaText"></div><button class="correct" id="taxNote">Proponer una corrección o agregar una región</button><div id="parts"></div><div id="links" style="margin:10px 0"></div>
+<div class="line"><span class="stats" id="qty"></span><select id="filter"><option value="">Todas las decisiones</option><option value="A">A · Distribución nativa cartografiada</option><option value="F">F · Distribución nativa inferida a partir de evidencia florística</option><option value="D">Dudosas</option><option value="X">Descartadas</option><option value="U">Sin resolver</option></select></div>
+<p class="muted" id="how"></p>
+<div class="wrap" id="audit"><table><thead><tr><th>Región · ECO_ID</th><th>Componente</th><th>Dictamen</th><th>Superposición¹</th><th id="proof">Pliegos²</th><th>Fundamento</th></tr></thead><tbody></tbody></table></div></div>
+</section>
+<section class="screen bound subpage robust" id="robustez" hidden>
+<div class="kicker">Robustez</div>
+<h1>¿Cuán robustos son los resultados?</h1>
+<div class="chapters"><a href="#robustez" aria-current="page">01 &nbsp; Cambiar los supuestos</a><a href="#escala">02 &nbsp; Cambiar la escala</a></div>
+<p class="lead copy">En siete ecorregiones del este de Norteamérica coinciden especies que representan el 44,74 % de los árboles censados. ¿Seguiría allí el máximo si quitáramos el fresno más abundante?</p>
+<div class="quick"><span>Probá un caso</span><button data-test="ash">Sin el fresno dominante</button><button data-test="plane">Otro reparto del plátano</button><button data-test="ev">Australia sin eucaliptos indeterminados</button></div>
+<div id="labMap"></div>
+<div class="robFoot">
+<p class="copy">La referencia usa el inventario y la especie elegidos con los criterios del <a href="#mapa">mapa principal</a>. Al excluir especies mantenemos el denominador. La diferencia se expresa en puntos porcentuales (pp). Los porcentajes de distintas ecorregiones no se suman.</p>
+<button id="scenarioNote" class="secondary">Comentar este escenario</button>
+</div>
+<div class="prose robText">
+<h2>Cómo interpretar las pruebas</h2>
+<details open><summary>¿Qué depende de las fuentes de distribución?</summary>
+<p>Con ambos inventarios y todas las especies, 342 ecorregiones reciben algún aporte. Si admitimos también las asignaciones dudosas se llega a 487. Al exigir cartografía de distribución nativa quedan 174. Hay más mapas disponibles para Norteamérica y Europa. Una región puede perder color por falta de cartografía aunque la flora documente allí una especie.</p>
+<p>Una asignación admitida por cartografía (A) o por evidencia florística (F) aporta según la abundancia y, en híbridos, la fracción del linaje. La categoría de evidencia no multiplica ni reduce ese aporte.</p></details>
+<details><summary>¿Cómo influyen los híbridos y las especies dominantes?</summary>
+<p>Al retirar el fresno dominante del conjunto de ambos inventarios, el máximo se desplaza a los bosques de la meseta de Guizhou, en China (19,23 %). En los bosques mixtos de los Apalaches, el aporte baja de 44,74 % a 12,54 %.</p>
+<p>Al excluir híbridos retiramos sus aportes. Al cambiar los pesos del plátano o del tilo redistribuimos el mismo número de árboles entre dos progenitores. Si ambos están presentes en una región, el total allí se conserva. Al quitar <i>Fraxinus pennsylvanica</i> vemos cuánto depende de una sola especie la concentración de aportes en Norteamérica.</p></details>
+<details><summary>¿Qué aporta el tratamiento de los eucaliptos?</summary>
+<p>El panel de 51 omite los once eucaliptos identificados y el grupo sin determinar. La otra opción excluye solo ese grupo. En el este de Australia, la asignación de 4.054 ejemplares sin identificar aporta por sí sola 7,87 puntos en espacios verdes. <a href="#eucaliptos">Cómo se definió el área común</a>.</p></details>
+<details><summary>¿Cómo se hizo el contraste de herbario?</summary><p>Para el ficus, el ligustro y el paraíso exigimos respaldo adicional. Se admite un indicio de hábitat, al menos tres registros concordantes en provincias chinas o, para el paraíso, una procedencia publicada. Esta prueba comparte información con el análisis original y depende del esfuerzo de colección. <a href="#sensibilidad">Consultar los métodos</a>.</p></details>
+</div>
+<a class="nextStudy" href="#escala"><small>02 &nbsp; Cambiar la escala</small><span>Buenos Aires antes de las veredas →</span></a>
+</section>
+<section class="screen bound subpage robust" id="escala" hidden>
+<div class="kicker">Robustez</div>
+<h1>Buenos Aires antes de las veredas</h1>
+<div class="chapters"><a href="#robustez">01 &nbsp; Cambiar los supuestos</a><a href="#escala" aria-current="page">02 &nbsp; Cambiar la escala</a></div>
+<p class="lead copy">¿Cuántos árboles censados pertenecen a especies que crecían espontáneamente donde hoy está Buenos Aires, antes de la llegada europea?</p>
+<p class="copy intro">El mapa mundial admite una especie con presencia natural en cualquier parte de una ecorregión. Aquí pedimos que haya tenido una población silvestre dentro de los límites actuales de la ciudad, aproximadamente entre 1000 y 1492 d. C. Al acercarnos cambia también la pregunta.</p>
+<div class="bridgeScale">
+<h2>¿Qué significa el cero de la Pampa Húmeda?</h2>
+<p class="copy">En el mapa principal, ninguno de los ocho casos evaluados para esta ecorregión cumple el criterio de inclusión. Si admitimos tres asignaciones dudosas, el pindó, el ceibo y el ombú, el valor pasa de <b>0 a 1,64 %</b> del total censado. Ambos resultados dependen de las especies analizadas y de la evidencia que aceptamos.</p>
+<p class="copy">El tala, por ejemplo, queda fuera de la selección mundial por su baja abundancia. Para investigar la historia de la ciudad volvemos a los inventarios completos e incluimos también árboles poco frecuentes.</p>
+<button id="showPampa" class="correct">Comparar la Pampa Húmeda en los dos escenarios →</button>
+</div>
+<div class="localNav"><a href="#hipotesis">Probar hipótesis con los censos ↓</a><a href="#fuentesLocales">Consultar las fuentes ↓</a></div>
+<div class="landscape">
+<figure><a href="./relieve.jpg" target="_blank" rel="noopener"><img src="./relieve.jpg" loading="lazy" width="648" height="691" alt="Unidades geomórficas de Buenos Aires. El paleoacantilado separa las tierras altas de la planicie estuárica."></a>
+<figcaption>Relieve de Buenos Aires. La franja blanca rayada marca el antiguo acantilado. El mapa reconstruye geoformas con datos modernos. <a href="./relieve.jpg" target="_blank" rel="noopener">Ampliar</a> · Nabel y Becerra Serial, 2008, fig. 6, <a href="https://boletinsgm.igeolcu.unam.mx/bsgm/images/epoca04/6002/a4f6.jpg">original</a> sin cambios, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
+<div class="prose">
+<h2>¿Hasta dónde subía el talar?</h2>
+<p>La barranca que todavía se reconoce en Belgrano, Retiro y Parque Lezama separaba los altos de la llanura costera. Sobre sus pendientes bien drenadas y en el borde de los bajos de Flores pudieron crecer parches de talar, con especies del Espinal. En las lomas entre arroyos habrían predominado los pastizales. <a data-ref="1"></a> <a data-ref="3"></a> <a data-ref="19"></a></p>
+<p>¿Se internaba el talar en esas lomas? En la antigua Villa Talar, cerca de Agronomía, se recuerdan grandes talas en la finca de los Altube. Podían ser restos de un bosque o árboles de un cerco vivo. Un plano previo al loteo que muestre su disposición ayudaría a distinguir ambas historias. <a data-ref="2"></a></p>
+<p>Hacia el norte hay talares de barranca. Hacia Magdalena y Punta Indio muchos crecen sobre cordones de conchilla. Es tentador unir esos puntos en el mapa. Las diferencias de suelo y relieve dejan abierta la posibilidad de que el bosque haya sido discontinuo. También merece revisión la noticia de chañares en Recoleta. <a data-ref="6"></a></p>
+</div></div>
+<div class="prose robText">
+<h2>El delta estaba lejos. El río ya estaba ahí.</h2>
+<p>Hacia 1500, el frente del delta del Paraná habría estado aguas arriba de la isla Martín García. Loponte y colaboradores reconstruyeron su posición extrapolando tasas de avance posteriores. Aun entonces, el Riachuelo podía depositar sedimentos y formar orillas donde se establecieran sauces o ceibos. <a data-ref="9"></a> <a data-ref="26"></a></p>
+<figure><a href="./delta.webp" target="_blank" rel="noopener"><img src="./delta.webp" width="1772" height="888" alt="Reconstrucción del avance del delta del Paraná, con la isla Martín García en la posición 4." loading="lazy"></a>
+<figcaption>Los frentes sucesivos del delta y los sitios arqueológicos guaraníes. El número 4 ubica Arenal Central, en Martín García. <a href="./delta.webp" target="_blank" rel="noopener">Ampliar</a> · Loponte y colaboradores, 2025, <a href="https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2025.1535551/full#F20">fig. 20</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+<p>En los valles del Maldonado, el Vega y el Medrano distinguimos tres ambientes posibles. En el talud podían crecer especies del talar. En el fondo inundable, pajonales y juncales. Cerca de la desembocadura, algún banco estable pudo albergar árboles ribereños. Los rellenos y las canalizaciones dificultan reconocer esos sitios en la costa actual. <a data-ref="27"></a> <a data-ref="26"></a></p>
+<p>La presencia de un ceibo aislado, de un ceibal o de una selva marginal requiere evidencias diferentes. Para Punta Lara se propuso que la selva actual se habría ensamblado a partir del siglo XIX. Algunas de sus especies pudieron llegar mucho antes. <a data-ref="8"></a></p>
+<h2>Las pistas más antiguas y las más cercanas</h2>
+<p>La Noria, junto al Autódromo, conserva evidencia de ocupación prehispánica. Las publicaciones que revisamos no identifican allí especies arbóreas que podamos cruzar con el censo. Más al sur, en Los Tres Ombúes, Punta Indio, se identificaron 78 de 100 fragmentos de carbón de un contexto prehispánico. <a data-ref="12"></a> <a data-ref="7"></a></p>
+<figure class="carbon"><h3>La leña de Los Tres Ombúes</h3><div id="charcoal"></div><figcaption>Fragmentos de carbón sobre 100 estudiados. Ghiani Echenique, Valencia y Paleo (2020). La madera pudo viajar. Los recuentos también dependen de la elección de la leña y de su preservación.</figcaption></figure>
+<p>Las actas del Cabildo, conocidas aquí por transcripciones, mencionan algarrobos hacia el Riachuelo en 1590 y la protección de renuevos de sauce en 1610. Son pistas locales posteriores al período estudiado. El sauce criollo es el único sauce nativo del país. «Algarrobo» deja más dudas acerca de la especie. <a data-ref="3"></a> <a data-ref="4"></a> <a data-ref="17"></a> <a data-ref="25"></a></p>
+</div>
+<div id="hipotesis">
+<div class="kicker">Laboratorio de hipótesis</div>
+<h2 class="copy">¿Cuánto pesa cada decisión?</h2>
+<p class="copy intro">Si las especies que marcás hubieran crecido aquí, ¿qué porcentaje de los árboles de cada inventario les correspondería? Los tres ejercicios ensayan criterios distintos. Son hipótesis abiertas. El menor y el mayor porcentaje no definen un intervalo de confianza.</p>
+<div id="presets" class="localGrid"></div>
+<p class="copy intro">Cada botón reemplaza la selección. Probá sumar el ombú y después el pindó. Los frutos de pindó hallados en el humedal del Paraná inferior pudieron viajar con personas. En el caso del ombú, una larga historia de plantación complica la interpretación de los ejemplares antiguos. <a data-ref="14"></a> <a data-ref="4"></a></p>
+<div class="choiceLine"><b id="localSelection"></b><button id="clearLocal" class="correct">Limpiar selección</button></div>
+<div id="localSummary" aria-live="polite"></div>
+<div class="choiceLine"><label>Buscar <input type="search" id="localSearch" placeholder="Nombre común o científico"></label><span id="localFound"></span><button id="exportLocal" class="correct">Descargar selección CSV</button></div>
+<div id="candidates"></div>
+<div class="robFoot"><p>¿Conocés un pliego, una mensura antigua o un estudio que ayude a revisar estas hipótesis? Indicá la especie, el lugar y la fecha, si los conocés.</p><button class="action" id="localNote">Aportar evidencia local</button></div>
+<div class="prose robText">
+<h2>Cómo hicimos el recuento</h2>
+<p>Para cada inventario sumamos los registros de las etiquetas elegidas y dividimos por el total censado, incluidos los árboles sin identificar. «Todo» suma ambos numeradores y ambos denominadores. Una especie puede ser local aunque el ejemplar plantado provenga de otro lugar.</p>
+<p>Partimos de 28 etiquetas estudiadas en veredas y buscamos coincidencias literales en espacios verdes. Agregamos una etiqueta de tala de identificación incierta para ensayar su efecto. Esta revisión parcial incluye especies poco abundantes que no entraron en el mapa mundial. Las etiquetas que faltan quedan sin evaluar.</p>
+<p>La lista regional reproduce 20 coincidencias con el anexo II de Burgueño (p. 165). Aceptamos <i>Celtis tala</i>, que el autor menciona entre paréntesis. Mantenemos separados los nombres de los higuerones para reproducir el cruce aun cuando se traten como sinónimos. Cada ejemplar se cuenta una vez. <a data-ref="4"></a> <a data-ref="22"></a></p>
+<p>El inventario de espacios verdes registra 148 ejemplares como <i>Celtis ehrembergiana</i>. Incluso si la grafía corresponde a <i>C. ehrenbergiana</i>, ese nombre se aplicó a más de una entidad. Los dejamos fuera de las tres listas iniciales. Podés incluirlos por separado. <a data-ref="29"></a></p>
+<a href="./datos/hipotesis_caba.csv" download>Descargar los recuentos y las tres listas (CSV)</a>
+</div></div>
+<div id="fuentesLocales"><h2>Fuentes para el cambio de escala</h2><ol id="bibliografia"></ol></div>
+<a class="nextStudy" href="#robustez"><small>01 &nbsp; Cambiar los supuestos</small><span>Volver a los escenarios mundiales →</span></a>
+</section>
+
+<section id="metodos" class="screen bound subpage" hidden>
+<div class="kicker">Métodos · Estudio biogeográfico</div>
+<h1>Cómo se construyó el mapa</h1>
+<p class="lead">Para cada ecorregión terrestre estimamos qué proporción del arbolado público censado en Buenos Aires pertenece a especies o linajes cuya distribución natural incluye alguna parte de esa región. Para simplificar la lectura, usamos «especie» también cuando el inventario solo identifica el género. En esos casos indicamos hasta dónde llega la identificación.</p>
+<figure class="methodFig">
+<a class="figLink" href="./Arbolado_metodologia.png" target="_blank" rel="noopener" aria-label="Ampliar el esquema de la metodología en otra pestaña">
+<img src="./Arbolado_metodologia.png" width="2480" height="2700" loading="lazy" decoding="async" alt="Los censos de Buenos Aires aportan la abundancia de cada especie. Los mapas y las floras indican en qué ecorregiones es nativa. En los bosques mixtos de los Apalaches, 188.650 árboles equivalentes sobre 421.682 registros representan el 44,74 % del arbolado.">
+</a>
+<figcaption><a href="./Arbolado_metodologia.png" target="_blank" rel="noopener">Ampliar figura <span aria-hidden="true">↗</span></a><a href="./Arbolado_metodologia.png" download>Descargar PNG</a><a href="#universo">Ir al texto <span aria-hidden="true">↓</span></a></figcaption>
+</figure>
+<div class="essay"><aside><a href="#universo">Los inventarios</a><a href="#evidencia">Distribución nativa</a><a href="#hibridos">Híbridos</a><a href="#eucaliptos">Eucaliptos</a><a href="#calculo">Cálculo regional</a><a href="#sensibilidad">Incertidumbre</a><a href="#datos">Datos y código</a><a href="#ia">Cómo trabajamos con IA</a></aside>
+<div class="prose">
+<h2 id="universo">Dos inventarios y una unidad de análisis</h2>
+<p>Para cada ámbito usamos el inventario más reciente al que tuvimos acceso. Combinamos 370.180 registros del <a href="https://data.buenosaires.gob.ar/dataset/arbolado-publico-lineal">arbolado público lineal de 2017–18</a> y 51.502 del inventario de <a href="https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes">espacios verdes de 2011</a>. Cada registro tiene el mismo peso. Como el mosaico combina dos fechas, las diferencias entre veredas y espacios verdes también podrían reflejar cambios ocurridos entre los dos relevamientos.</p>
+<p>El inventario de veredas aporta el 87,79 % de los 421.682 registros y el de espacios verdes, el 12,21 %. Este último incluye, entre otros, parques, plazas, jardines y canteros. Para calcular los porcentajes usamos como denominador el total de registros del inventario elegido, incluidos los árboles de los que se desconoce tanto la especie como el género. No extrapolamos los resultados a los árboles de predios privados.</p>
+<p>Unificamos las grafías y algunos sinónimos y agrupamos los cultivares por especie. Conservamos las etiquetas originales. Para los dos fresnos americanos mantuvimos las identificaciones de los censos, aún pendientes de validación botánica.</p>
+<p>Ordenamos los taxones identificados por su abundancia en el conjunto de los dos inventarios. Los primeros 51 incluyen los 32 más abundantes de las veredas y otros 19. En total reúnen 379.566 árboles, el 90,01 % de los registros. Al incorporar por separado los 4.558 <a href="#eucaliptos">eucaliptos</a>, sin contar ningún ejemplar dos veces, la cobertura del mapa llegó al 91,09 %.</p>
+<div class="wrap"><table><thead><tr><th>Inventario</th><th>Total</th><th>En el análisis</th><th>Cobertura</th></tr></thead><tbody><tr><td>Veredas</td><td>370.180</td><td>345.391</td><td>93,30 %</td></tr><tr><td>Espacios verdes</td><td>51.502</td><td>38.733</td><td>75,21 %</td></tr><tr><td>Mosaico</td><td>421.682</td><td>384.124</td><td>91,09 %</td></tr></tbody></table></div>
+<p>La cobertura se refiere a la proporción de árboles incluidos en el análisis, independientemente de cuántas especies representen. En los espacios verdes quedó afuera casi uno de cada cuatro árboles, frente a uno de cada quince en las veredas. Esta diferencia limita la comparación entre ambos ámbitos.</p>
+<h2 id="evidencia">Cómo delimitamos las áreas nativas</h2>
+<p>Como unidades geográficas usamos las 846 ecorregiones terrestres de <a href="https://developers.google.com/earth-engine/datasets/catalog/RESOLVE_ECOREGIONS_2017">RESOLVE 2017</a>. El análisis excluye la categoría de roca y hielo. Para representar las regiones en el mapa usamos la proyección equivalente Equal Earth y geometrías simplificadas.</p>
+<p><a href="https://doi.org/10.1111/geb.70064">Kindt y Pedercini (2025)</a> utilizaron estas mismas ecorregiones para construir <a href="https://zenodo.org/records/13166796">EcoregionsTreeFinder</a>, una base de datos que combina observaciones georreferenciadas de especies arbóreas con información sobre sus áreas de distribución nativa. Para cada especie observada en una ecorregión calcularon qué superficie de esa ecorregión se superpone con los «países botánicos» donde la especie se considera nativa, según la <i>World Checklist of Vascular Plants</i>.</p>
+<p>Tomamos como candidatas las combinaciones de especie y ecorregión con superposición positiva. Un país botánico puede ser mucho más extenso que la ecorregión y la especie podría ser nativa solo de otra parte de ese territorio. Además, el cultivo y la naturalización pueden explicar observaciones fuera del área de origen. Por eso revisamos las combinaciones candidatas y buscamos otras mediante el cruce de mapas de distribución nativa con las ecorregiones y la consulta de floras regionales. Esta búsqueda complementaria fue selectiva.</p>
+<p>Documentamos <strong>2.345 decisiones</strong> sobre qué especies o linajes considerar nativos de cada ecorregión. Corresponden a 2.194 pares distintos de linaje y ecorregión. La diferencia se debe a que <i>Populus deltoides</i> y <i>P. nigra</i> figuran tanto por separado como en su condición de progenitores de <a href="#ficha-50"><i>Populus × canadensis</i></a>.</p>
+<p>Las <a href="#especies">fichas de las especies</a> muestran cada decisión y su fundamento. También se puede <a href="./datos/dictamenes.csv" download>descargar la tabla completa (CSV)</a>. En el mapa principal admitimos 1.149 de las 2.345 asignaciones evaluadas. Dimos el mismo peso por ejemplar a los dos tipos de evidencia que se describen a continuación.</p>
+<h3>A · Distribución nativa cartografiada</h3>
+<p>En 677 casos admitimos la asignación a partir de la superposición de las ecorregiones con mapas de distribución nativa. Usamos el <a href="https://research.fs.usda.gov/feis/treedistributionmaps">atlas de Little</a> para árboles de Norteamérica, en su <a href="https://github.com/wpetry/USTreeAtlas">versión digital</a>, y los mapas de <a href="https://data.mendeley.com/datasets/hr5h2hcgg4/19">Caudullo y colaboradores</a> para especies leñosas europeas. Calculamos superficies en EPSG:6933 con los polígonos sin simplificar. El umbral operativo de admisión fue una superposición del 1 % de la superficie de la ecorregión. Los contactos menores y los puntos aislados quedaron, en general, como dudosos. Documentamos las excepciones por hábitat o conflicto taxonómico en las fichas.</p>
+<h3>F · Distribución nativa inferida a partir de evidencia florística</h3>
+<p>En 472 casos usamos evidencia florística. Interpretamos los límites geográficos, los ambientes y los rangos altitudinales descritos en <a href="https://powo.science.kew.org/">Plants of the World Online</a>, floras regionales y estudios específicos. La asignación a una ecorregión es una inferencia de este estudio. Este grupo incluye el caso especial de los <a href="#eucaliptos">eucaliptos sin identificación específica</a>. Una misma especie puede tener respaldo cartográfico en una región y florístico en otra, como sucede con <a href="#ficha-13"><i>Acer negundo</i></a>.</p>
+<p>Clasificamos 754 combinaciones como dudosas (D) por límites inciertos o discrepancias entre fuentes. Solo contribuyen en la vista inclusiva. Otras 417 quedaron descartadas (X) y 25 de eucaliptos siguen sin resolver (U). Estas últimas carecen de respaldo regional suficiente incluso para la vista inclusiva.</p>
+<p>La resolución de la evidencia es desigual. Las asignaciones florísticas de las incorporaciones al panel constituyen hipótesis regionales preliminares. En especies muy cultivadas o de distribución amplia, como el <a href="#ficha-40">laurel de jardín (adelfa)</a> y el <a href="#ficha-39">lapachito amarillo (guarán)</a>, la delimitación requiere más revisión. Un ejemplar cultivado por sí solo nunca justifica una asignación.</p>
+<h3>Contraste con colecciones de herbario</h3>
+<p>Para <i>Ficus benjamina</i>, <i>Ligustrum lucidum</i> y <i>Melia azedarach</i> consultamos 6.360 registros georreferenciados de ejemplares preservados en 90 conjuntos de <a href="https://www.gbif.org/">GBIF</a>. Retuvimos 5.283 tras quitar duplicados por identificador, ausencias, puntos fuera de polígonos, problemas de coordenadas o identificación, incertidumbre declarada superior a 5 km e indicios textuales de cultivo, introducción o ambientes humanizados. Admitimos registros sin incertidumbre declarada.</p>
+<p>Contamos celdas de 0,1° con registros para detectar concentraciones de muestreo. En China contrastamos localidades con las provincias de Natural Earth y las floras, y agregamos las <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9689450/">43 entradas de procedencias del complejo <i>Melia azedarach</i></a>. Un pliego documenta presencia. Determinar si la población es nativa requiere además evidencia histórica, geográfica y ecológica.</p>
+<h2 id="hibridos">Cómo representamos los híbridos</h2>
+<p>Distribuimos la abundancia de cada híbrido por mitades entre los progenitores de cada generación. Se trata de un supuesto genealógico. No se midió la ascendencia genética de los ejemplares porteños.</p>
+<div class="wrap"><table><thead><tr><th>Taxón censado</th><th>Árboles</th><th>Distribuciones y pesos</th></tr></thead><tbody>
+<tr><td><a href="#ficha-2">Plátano</a></td><td>33.875</td><td><i>Platanus occidentalis</i> y <i>P. orientalis</i>, 50 % cada uno.</td></tr>
+<tr><td><a href="#ficha-5">Tilo híbrido</a></td><td>16.283</td><td><i>Tilia americana</i> y <i>T. tomentosa</i>, 50 % cada uno.</td></tr>
+<tr><td><a href="#ficha-20">Limonero</a></td><td>1.774</td><td><i>Citrus medica</i> 50 %, <i>C. maxima</i> 25 % y <i>C. reticulata</i> 25 %.</td></tr><tr><td><a href="#ficha-42">Rosa china</a></td><td>898</td><td><i>Hibiscus cooperi</i> y <i>H. kaute</i>, 50 % cada uno.</td></tr><tr><td><a href="#ficha-47">Fotinia</a></td><td>777</td><td><i>Photinia glabra</i> y <i>P. serratifolia</i>, 50 % cada uno.</td></tr><tr><td><a href="#ficha-50">Álamo híbrido</a></td><td>658</td><td><i>Populus nigra</i> y <i>P. deltoides</i>, 50 % cada uno.</td></tr></tbody></table></div>
+<p>En el tilo usamos el área de <i>T. tomentosa</i> como aproximación a la de <i>T. petiolaris</i>, según la sinonimia de Kew. El área puede ser más amplia que la del linaje hortícola. En el limonero descompusimos la rama del naranjo amargo en pomelo asiático y mandarina. Las fichas enlazan los estudios de ascendencia.</p>
+<h2 id="eucaliptos">Eucaliptos sin identificación específica</h2>
+<p>Los censos registraron 4.558 eucaliptos. Asignamos 493 ejemplares identificados según sus propias especies. Los restantes 4.065 forman una unidad especial, <a href="#ficha-52"><i>Eucalyptus</i> sp.</a> En 82 de los 125 nombres de espacios verdes con eucaliptos no se identificó ninguno a nivel de especie. Por eso evitamos extrapolar las frecuencias de los identificados a todos los demás.</p>
+<p>Asignamos los indeterminados a las ecorregiones que pertenecen al área nativa de las once especies candidatas de ambos censos. Solo los bosques templados del este de Australia (168) cumplen esa condición en ambos escenarios. El bloque aporta allí 0,964 puntos porcentuales del mosaico. Usamos <i>E. globulus</i> en sentido amplio y conservamos el nombre censal <i>E. citriodora</i> como candidata bajo <i>Corymbia citriodora</i>.</p>
+<p>La lista puede ser incompleta. Una especie adicional podría modificar la intersección. La revisión fue detallada en las tres ecorregiones comunes a las once especies en la preselección y preliminar en las otras 33. Para explorar el supuesto se puede desactivar el grupo indeterminado o consultar el <a href="./datos/eucaliptos.html">análisis de sensibilidad de los eucaliptos</a>.</p>
+<h2 id="calculo">Qué mide el porcentaje</h2>
+<p>Multiplicamos la abundancia de cada taxón por la suma de las fracciones de sus linajes admitidos en la ecorregión. Para una especie sin descomposición parental, esa suma vale uno si está admitida y cero en los demás casos.</p>
+<div class="example"><strong>Porcentaje regional = 100 × Σ (abundancia × fracción regional) / total del inventario elegido</strong><p>En los Apalaches, los 33.875 plátanos del mosaico aportan 16.937,5 árboles equivalentes, o 4,02 puntos porcentuales, por el linaje de <i>P. occidentalis</i>.</p></div>
+<p>Cada árbol puede contribuir a varias regiones, con un máximo de una unidad en cada una. Por eso los porcentajes regionales no se suman. Una población limitada a un corredor fluvial puede determinar el valor de toda la ecorregión. El mapa representa afinidad biogeográfica y no permite identificar el vivero o el origen material de los ejemplares plantados.</p>
+<p>El mapa principal asigna un aporte positivo a 342 ecorregiones. Las otras 504 tienen valor cero. En 330 no se registraron pares candidatos y en 174 los pares evaluados no aportan. Ambos casos se muestran con el mismo color. Un cero no demuestra ausencia biológica.</p>
+<h2 id="sensibilidad">Cuánto depende el resultado de los supuestos</h2>
+<p>Los filtros preservan el denominador del inventario elegido. Al sumar los pares dudosos, las regiones con aporte en el mosaico pasan de 342 a 487. Al limitar la evidencia a cartografía nativa quedan 174, con un sesgo hacia Norteamérica y Europa por la disponibilidad de mapas. La vista de diferencias resta a cada porcentaje de espacios verdes el de veredas y se expresa en puntos porcentuales.</p>
+<p>En el contraste de las tres especies priorizadas exigimos, además de la admisión, un pliego con indicios textuales de hábitat, tres registros de provincias chinas concordantes o una procedencia publicada de <i>Melia</i> para esa especie. El total baja a 332 regiones. Esta prueba comparte evidencia con la clasificación principal y depende del esfuerzo de colección.</p>
+<p>Los pesos alternativos de plátano y tilo permiten aumentar o reducir la contribución de sus progenitores norteamericanos. Cada cambio ajusta la otra fracción para conservar la abundancia de la especie censada. Estos escenarios exploran supuestos y no constituyen intervalos de confianza.</p>
+<p>En <a href="#robustez">Robustez</a> se puede comparar cada escenario con la referencia. Al <a href="#escala">cambiar la escala</a> evaluamos otra pregunta con fuentes históricas y recuentos por etiqueta censal. Ese ejercicio no modifica las asignaciones mundiales.</p>
+<button class="action" data-contrib="Métodos">Comentar los métodos</button>
+</div></div></section>
+<section id="ia" class="screen bound subpage" hidden>
+<div class="kicker">Investigar con IA · Martín Oesterheld · 28 de diciembre de 2026</div>
+<h1 id="motivacion">Una comunidad de árboles</h1>
+<div class="iaStory prose">
+<p>La Ciudad Autónoma de Buenos Aires, Argentina, es, entre otras cosas, una enorme comunidad de árboles, en su mayoría plantados por humanos. Forman elementos lineales a lo largo de las veredas o planos en las plazas y parques. Como agrónomo especializado en ecología, me interesa la distribución de las especies de plantas y su origen evolutivo. Como porteño, admiro diariamente esa comunidad de árboles y me intereso por sus nombres y su origen. El origen es especialmente intrigante porque esta ciudad está en la región pampeana, famosa por su carencia de árboles.</p>
+<p>También me interesa el trabajo con inteligencia artificial desde la irrupción de ChatGPT a fines de 2022. En particular, me intriga cómo modifica el trabajo de investigación científica. El proyecto que estás leyendo explora, en forma de experimento inconcluso, esa coexistencia entre inteligencia humana e inteligencia artificial aplicadas al estudio del origen de los árboles que vemos en la ciudad.</p>
+<h2 id="dialogo">Interacción con la IA</h2>
+<p>Empecé con una idea de lo que quería lograr y se la transmití a ChatGPT 6.3 Astra Alta, del cual tengo una licencia de 20 dólares por mes. Le dije que quería hacer un mapa mundial que mostrara, mediante un gradiente de colores, qué proporción de los árboles de CABA pertenece a especies originarias de cada región.</p>
+<p>Por ejemplo, si, como sospechaba, el fresno americano era el árbol más abundante en CABA, las ecorregiones de su área de distribución original deberían pintarse de un color que reflejara esa preponderancia. En cambio, una especie poco abundante en CABA debería agregar poco «color» a sus ecorregiones. Y así con todas las especies en todas las ecorregiones del mundo. Y le subí los datos del relevamiento más reciente de árboles de las veredas de la ciudad.</p>
+<p>Le di una idea de cómo creía que habría que hacer el trabajo, aunque tal vez eso no era necesario.</p>
+<blockquote class="iaPrompt">
+<p>«Entonces, las dificultades que encontramos son:</p>
+<ol>
+<li>Definir un mapa biogeográfico con una escala interesante y apropiada para un mapa global.</li>
+<li>“Mapear” cada especie de CABA a una o más de las unidades biogeográficas del mapa anterior.</li>
+<li>Calcular la abundancia relativa de cada especie en CABA.</li>
+<li>Hacer el mapa que estoy pensando.</li>
+</ol>
+<p>¿Qué piensas y cómo abordarías el trabajo?»</p>
+</blockquote>
+<p>Siete minutos más tarde, el modelo volvió con sendos hallazgos bibliográficos que resolvían los dos primeros pasos. Encontró un <a href="#evidencia">mapa de ecorregiones del mundo</a> y una <a href="https://zenodo.org/records/13166796">base de datos de distribución de especies de árboles</a>. Los descargó, los procesó, propuso el índice que calcularíamos para representar el color y generó una primera versión del mapa en formato HTML.</p>
+<p>También puntualizó asuntos que debíamos resolver. La base de distribución asignaba especies a muchas ecorregiones, probablemente por la presencia de individuos plantados (tipas en la Pampa Húmeda, por ejemplo). También debíamos resolver qué hacer con los árboles de CABA que son en realidad híbridos entre dos o más especies de diferente origen (plátanos y tilos, por ejemplo).</p>
+<p>Siguió una serie de idas y vueltas en las que fuimos perfeccionando el mapa. De mi parte, breves sugerencias o preguntas. De parte de la IA, un montón de sugerencias, decisiones, exploraciones y cálculos, muchísimos cálculos.</p>
+<p>Por ejemplo, para incorporar el plátano híbrido al mapa propuse usar las áreas de distribución nativa de sus dos progenitores, <i>Platanus orientalis</i> y <i>P. occidentalis</i>, y asignar a cada uno la mitad del peso del híbrido en el censo. Le pedí a la IA que evaluara el rigor y la factibilidad de la propuesta antes de modificar el mapa.</p>
+<p>La IA revisó la evidencia genética, consiguió los mapas de distribución de ambos progenitores, los cruzó con las ecorregiones y simuló el efecto del reparto. Recomendó usar el 50/50 como supuesto de trabajo, dada la falta de datos genéticos sobre los plátanos porteños, y propuso evaluar cuánto cambiarían los resultados con <a href="#egeo">otras ponderaciones</a>. El resto de los híbridos se resolvió con <a href="#hibridos">el mismo criterio</a>.</p>
+<p id="responsabilidad">En definitiva, yo planteé el problema, aporté los censos, propuse algunos de los criterios, discutí otros que me sugirió ChatGPT y decidí cuáles usar en términos generales. También decidí qué incertidumbres estaba dispuesto a aceptar y cuáles quería explorar.</p>
+<p id="limites">Pero la IA tomó muchas decisiones que todavía no he podido cotejar una por una y que dudo que alguna vez pueda cotejar en su totalidad. Afortunadamente, dejó documentadas las <a href="./datos/dictamenes.csv" download>¡2.345 decisiones!</a> que tomó al evaluar el origen de los árboles y las incorporó a las <a href="#especies">fichas de las especies</a> de este sitio para que las verifiques y comentes si querés.</p>
+<p>Solamente para precisar el área de distribución natural de tres de las especies más abundantes de Buenos Aires, descargó y procesó 6.360 registros georreferenciados de ejemplares de herbario de 20 países y territorios. Escribió un programa que, entre otras cosas, buscaba en las descripciones de los ejemplares, incluso en chino, indicios de que se tratara de individuos cultivados. Al cruzar las coordenadas con los polígonos de las ecorregiones del mundo y aplicar los demás filtros, descartó 1.077 registros y conservó 5.283.</p>
+<p>Este es apenas uno de los procedimientos que desarrolló. Los <a href="#descargas">archivos que acompañan este trabajo</a> incluyen 28 programas y módulos escritos por la IA en Python.</p>
+<h2 id="reflexiones">Reflexiones</h2>
+<p>Toda la interacción con la IA durante este proyecto me recordó el trabajo entre director y estudiante de doctorado que tuve la suerte de vivir en ambos roles durante muchos años. Durante la mayor parte del proyecto, yo actuaba como director y la IA como estudiante con una velocidad extraordinaria y gran iniciativa.</p>
+<p>No sé si este trabajo está bien hecho, pero sí puedo atestiguar que nunca hice un trabajo tan bien documentado. La IA no se limitó a dar un resultado sino varios para cada aspecto del trabajo. Cuando los humanos escribimos un <i>paper</i> intentamos contar una historia, en la inmensa mayoría de los casos la más verídica posible. Pero lo que generamos con la IA es una herramienta de exploración, un <i>paper</i> en movimiento.</p>
+<p>La velocidad de trabajo es asombrosa. Trabajé menos de 10 horas. Empecé el 15 de diciembre y llegué a esta versión el 28, trabajando breves momentos durante mi tiempo libre. La mayor parte de ese tiempo fue usado para procesar lo que la IA generaba, editar algunos de los textos y escribir toda esta sección casi sin asistencia de la IA.</p>
+<button class="action" data-contrib="Investigación con IA">Comentar esta experiencia</button>
+</div></section>
+<section class="screen bound subpage" id="datos" hidden>
+<div class="kicker">Prepublicación · Diciembre de 2026</div><h1>Datos, código y fuentes</h1>
+<p class="lead">Martín Oesterheld · Facultad de Agronomía, Universidad de Buenos Aires. Mosaico de espacios verdes de 2011 y veredas de 2017–18. Revisión del sitio del 28 de diciembre de 2026.</p>
+<div class="essay"><aside><a href="#descargas">Descargas</a><a href="#versiones">Versiones</a><a href="#creditos">Fuentes y créditos</a></aside>
+<div class="prose"><h2 id="descargas">Reproducir el análisis</h2>
+<p>El paquete incluye las abundancias, las reglas de asignación, las fuentes y el código. Descomprimí el ZIP y ejecutá <code>python generar.py</code> con Python y pandas. Las tablas se regeneran sin conexión a partir de los insumos procesados. El archivo LEEME describe cómo verificar las decisiones.</p>
+<div class="files">
+<a download href="./datos/arbolado_mosaico.zip">Datos, métodos y código del mosaico <span>ZIP</span></a>
+<a download href="./datos/hipotesis_caba.csv">Hipótesis locales, recuentos y fuentes <span>CSV</span></a>
+<a download href="./datos/balance.csv">Abundancia de las 63 unidades por inventario <span>CSV</span></a>
+<a download href="./datos/mapa.csv">Resultados de las 846 ecorregiones <span>CSV</span></a>
+<a download href="./datos/dictamenes.csv">Fundamentos de los 2.345 cruces <span>CSV</span></a>
+<a download href="./datos/referencias.csv">Fuentes por taxón <span>CSV</span></a>
+<a href="./datos/eucaliptos.html">Revisión interactiva de los eucaliptos <span>HTML</span></a>
+<a download href="./datos/eucaliptos.zip">Eucaliptos, datos y código <span>ZIP</span></a>
+
+
+
+
+
+
+</div>
+<h2 id="versiones">Versiones del mapa</h2>
+<p><b>15 de diciembre · Mapa 1.</b> Integración de las distribuciones de 32 taxones, los linajes parentales y las pruebas de sensibilidad.</p>
+<p><b>17 de diciembre · Mapa 2.</b> Se unificaron las regiones sin aporte bajo el valor cero y se explicitaron los dos tipos de evidencia.</p>
+<p><b>17 de diciembre · Mapa 3.</b> Se reforzó el contraste de continentes y océanos. Esta es la base de la prepublicación web del 20 de diciembre. La versión web incluye el cuaderno de investigación y la recepción de aportes.</p>
+<p><b>21 de diciembre · Mapa 4.</b> Integramos los espacios verdes y las veredas, ampliamos la lista de especies y agregamos una comparación de inventarios. El archivo de la versión anterior conserva los análisis exclusivos de veredas.</p>
+<p><b>23 de diciembre · Robustez.</b> Separamos la exploración de escenarios del mapa de referencia. Agregamos la comparación regional, las hipótesis sobre la vegetación porteña y el cruce de sus nombres con ambos inventarios. La matriz mundial sigue siendo la del mapa 4.</p>
+<p><b>28 de diciembre · Primera versión para compartir.</b> Actualizamos la explicación de los métodos y el relato de la <a href="#ia">investigación con IA</a>. El estudio a <a href="#escala">escala local</a> tiene acceso propio en el menú. Conservamos los cálculos del mapa 4.</p>
+<details><summary>Archivo del mapa de veredas de 2017–18</summary><div class="files"><a download href="./datos/Arbolado_CABA_mundial_v3_datos.zip">Datos, código y documentación <span>ZIP · 3 MB</span></a>
+<a download href="./datos/Arbolado_CABA_mundial_v3.pdf">Informe científico <span>PDF · 7,5 MB</span></a>
+<a download href="./datos/Arbolado_CABA_mundial_v3.html">Mapa interactivo sin conexión <span>HTML · 2,8 MB</span></a>
+<a download href="./datos/Arbolado_CABA_mundial_v3.png">Lámina del mapa mundial <span>PNG</span></a></div></details><h2 id="creditos">Fuentes y créditos</h2>
+<p><a href="https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes">GCBA, espacios verdes</a> y <a href="https://data.buenosaires.gob.ar/dataset/arbolado-publico-lineal">GCBA, arbolado público lineal</a> (CC BY 2.5 AR). <a href="https://doi.org/10.1111/geb.70064">Kindt y Pedercini (2025)</a>, <a href="https://zenodo.org/records/13166796">EcoregionsTreeFinder</a> y <a href="https://developers.google.com/earth-engine/datasets/catalog/RESOLVE_ECOREGIONS_2017">Dinerstein y colaboradores, RESOLVE 2017</a>. Datos mundiales adaptados bajo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>Cartografía de <a href="https://research.fs.usda.gov/feis/treedistributionmaps">Little, USDA</a>, vía <a href="https://github.com/wpetry/USTreeAtlas">USTreeAtlas</a>, y <a href="https://data.mendeley.com/datasets/hr5h2hcgg4/19">Caudullo, Welk y San-Miguel-Ayanz, versión 19</a>. Fuentes botánicas en cada ficha. El ZIP de la versión de veredas incluye los identificadores de GBIF y créditos de los 90 conjuntos en colecciones.csv. Las licencias varían según el conjunto e incluyen restricciones de uso comercial.</p>
+<p>Fotografía de portada de <a href="https://commons.wikimedia.org/wiki/File:Avenida_del_Libertador_trees.jpg">tercerojista, Avenida del Libertador trees</a>, 15 de noviembre de 2008, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Versión redimensionada, con recorte y sombreado de presentación. Tipografías <a href="./newsreader-LICENSE.txt">Newsreader</a> y <a href="./dm-sans-LICENSE.txt">DM Sans</a>.</p>
+<p>Investigación de Martín Oesterheld con la participación de ChatGPT. El <a href="#ia">cuaderno de investigación</a> reconstruye quién hizo qué y los límites de la verificación.</p></div></div></section>
+
+</main>
+<footer class="foot"><div class="bound"><div><a class="brand" href="#inicio">Arbolado porteño</a><p>Martín Oesterheld · Buenos Aires · Diciembre de 2026</p></div><div><a href="#creditos">Fuentes y créditos</a><button data-contrib="Comentario general">Comentar</button></div></div></footer>
+<dialog id="contribute" aria-labelledby="fgTitle"><div class="dhead"><h2 id="fgTitle">Preparar un comentario</h2><button data-close aria-label="Cerrar">×</button></div>
+<form id="entry">
+<p><span id="guidance">Podés preparar una observación o proponer un cambio. El aporte no modifica el mapa.</span></p>
+<label>Tema<select name="tipo" id="kind"><option>Distribución</option><option>Taxonomía y censo</option><option>Métodos</option><option>Investigación con IA</option><option>Comentario general</option></select></label>
+<div id="detailFields"><label>Taxón<select id="tax"></select></label>
+<div id="pairs"><label id="lineage">Linaje<select id="lin"></select></label>
+<label>Ecorregión<select id="eco"></select></label>
+<div class="example" id="verdict"></div>
+<label>Propuesta<select id="proposal"><option>Revisar la asignación</option><option>Incluir</option><option>Excluir</option><option>Considerar dudosa</option><option>Agregar una referencia</option></select></label></div></div>
+<label>Comentario o fundamento<textarea required name="argumento" minlength="3" maxlength="4000" rows="4" placeholder="¿Qué observaste y qué sugerís revisar?"></textarea></label>
+<label>Fuente o enlace (opcional)<input name="fuente" maxlength="1000"></label>
+<div id="problem" role="alert"></div>
+<div style="display:flex;flex-wrap:wrap;gap:.6rem">
+<button class="action" type="submit">Revisar texto</button>
+<button id="saveText" class="secondary" type="button">Descargar texto</button></div>
+</form>
+<div id="thanks" hidden>
+<p id="nextStep"></p>
+<label>Texto de tu aporte<textarea id="summaryText" rows="8" readonly></textarea></label>
+<div style="display:flex;flex-wrap:wrap;gap:.6rem">
+
+<button class="secondary" id="copyText">Copiar texto</button>
+<button class="secondary" id="backText">Editar</button>
+</div><p id="copyStatus" role="status"></p>
+</div></dialog>
+</body></html>

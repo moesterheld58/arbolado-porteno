@@ -1,0 +1,226 @@
+﻿id,taxon,fuente,url
+1,Fraxinus pennsylvanica,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A105864-2
+1,Fraxinus pennsylvanica,USDA · Green ash,https://research.fs.usda.gov/silvics/green-ash
+1,Fraxinus pennsylvanica,Little · USDA/USFS,https://research.fs.usda.gov/feis/treedistributionmaps
+1,Fraxinus pennsylvanica,Vectores · USTreeAtlas,https://github.com/wpetry/USTreeAtlas
+1,Fraxinus pennsylvanica,Achinelli y Delucchi · Fresnos en Argentina,https://sedici.unlp.edu.ar/handle/10915/102774
+1,Fraxinus pennsylvanica,Flora del Cono Sur,https://app.floraargentina.edu.ar/cono-sur/especie.php?id=25554&origen=externo
+2,Platanus × acerifolia,Forest Research · Plátano,https://www.forestresearch.gov.uk/tools-and-resources/tree-species-database/london-plane-lpl/
+2,Platanus × acerifolia,Besnard et al. (2002) · Híbridos,https://serval.unil.ch/resource/serval%3ABIB_5A44AD56DC29.P001/REF.pdf#page=1
+2,Platanus × acerifolia,Kew · P. orientalis,https://powo.science.kew.org/taxon/685873-1
+2,Platanus × acerifolia,Kew · P. occidentalis,https://powo.science.kew.org/taxon/685871-1
+2,Platanus × acerifolia,Atlas de Little · Vectores,https://github.com/wpetry/USTreeAtlas
+2,Platanus × acerifolia,Caudullo et al. · v. 19,https://data.mendeley.com/datasets/hr5h2hcgg4/19
+2,Platanus × acerifolia,USDA · Sycamore,https://research.fs.usda.gov/silvics/sycamore
+3,Ficus benjamina,Kew · POWO,https://powo.science.kew.org/taxon/852486-1
+3,Ficus benjamina,Flora of Australia,https://profiles.ala.org.au/opus/foa/profile/Ficus%20benjamina
+3,Ficus benjamina,Flora of China,https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200006350
+3,Ficus benjamina,"Flora of Thailand 10(4), pp. 605–607",https://borneoficus.info/wp-content/uploads/2018/06/2011%E2%98%85Flora-of-Thailand-104%EF%BC%9A469-675.-2011.%E3%80%90Cecropiaceae-Moraceae%E3%80%91.pdf#page=139
+3,Ficus benjamina,Australian Tropical Rainforest Plants,https://apps.lucidcentral.org/rainforest/text/entities/ficus_benjamina.htm
+3,Ficus benjamina,"Flora of Australia, vol. 3",https://www.dcceew.gov.au/sites/default/files/env/pages/a08d125d-a6d0-47c4-85e9-9b7ac5d4931a/files/flora-australia-03-hamamelidales-casuarinales.pdf#page=59
+3,Ficus benjamina,GBIF · Consulta de ejemplares preservados,https://techdocs.gbif.org/en/openapi/v1/occurrence
+4,Ligustrum lucidum,Kew · POWO,https://powo.science.kew.org/taxon/610017-1
+4,Ligustrum lucidum,Revisión mundial del ligustro,https://pmc.ncbi.nlm.nih.gov/articles/PMC7406134/
+4,Ligustrum lucidum,Flora of China,https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200017794
+4,Ligustrum lucidum,GBIF · Consulta de ejemplares preservados,https://techdocs.gbif.org/en/openapi/v1/occurrence
+5,Tilia × moltkei,GCBA · Tilo,https://buenosaires.gob.ar/gcaba_historico/espaciopublicoehigieneurbana/gestion-comunal/arbopedia/tilo
+5,Tilia × moltkei,Universidad Nacional de Rosario,https://fcagr.unr.edu.ar/Extension/Informes%20tecnicos/plantarosario.htm
+5,Tilia × moltkei,USDA GRIN · T. × moltkei,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=409300
+5,Tilia × moltkei,Kew · T. petiolaris,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A835514-1
+5,Tilia × moltkei,Trees and Shrubs Online · Grupo Petiolaris,https://www.treesandshrubsonline.org/articles/tilia/tilia-tomentosa
+5,Tilia × moltkei,Kew · T. americana,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A286108-2
+5,Tilia × moltkei,Atlas de Little · Vectores,https://github.com/wpetry/USTreeAtlas
+5,Tilia × moltkei,Caudullo et al. · v. 19,https://data.mendeley.com/datasets/hr5h2hcgg4/19
+6,Melia azedarach,Kew · POWO,https://powo.science.kew.org/taxon/578949-1
+6,Melia azedarach,Australian National Botanic Gardens,https://anbg.gov.au/gnp/interns-2008/melia-azedarach.html
+6,Melia azedarach,USDA · GRIN,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=23936
+6,Melia azedarach,Flora regional de Bihar,https://forestrycorporation.bihar.gov.in/uploads/plants/Banka_final.PDF#page=31
+6,Melia azedarach,Australian Native Plants Society,https://anpsa.org.au/plant_profiles/melia-azedarach/
+6,Melia azedarach,Procedencias chinas · Tabla 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC9689450/
+6,Melia azedarach,GBIF · Consulta de ejemplares preservados,https://techdocs.gbif.org/en/openapi/v1/occurrence
+7,Jacaranda mimosifolia,Kew · POWO,https://powo.science.kew.org/taxon/130936-2
+7,Jacaranda mimosifolia,Asesor · Fundación Miguel Lillo,https://www.lillo.org.ar/revis/universo-tucumano/2019/2019-ut-v22.pdf#page=9
+7,Jacaranda mimosifolia,Bolivia · Valles secos,https://datos.siarh.gob.bo/biblioteca/index/?accion=itemDescarga&id=828#page=41
+8,Lagerstroemia indica,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A553576-1
+8,Lagerstroemia indica,USDA · GRIN,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=21393
+8,Lagerstroemia indica,Flora of China,https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014643
+9,Fraxinus americana,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A105770-2
+9,Fraxinus americana,USDA · White ash,https://research.fs.usda.gov/silvics/white-ash
+9,Fraxinus americana,Little · USDA/USFS,https://research.fs.usda.gov/feis/treedistributionmaps
+9,Fraxinus americana,Vectores · USTreeAtlas,https://github.com/wpetry/USTreeAtlas
+9,Fraxinus americana,Achinelli y Delucchi · Fresnos en Argentina,https://sedici.unlp.edu.ar/handle/10915/102774
+10,Tipuana tipu,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A254607-2
+10,Tipuana tipu,Fundación ProYungas,https://siga.proyungas.org.ar/wp-content/uploads/2020/06/AptitudEspeciesForestalesYungas.pdf#page=43
+10,Tipuana tipu,GCBA · Tipa,https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/arbopedia/especies-mas-frecuentes/tipa
+10,Tipuana tipu,Bolivia · Valles secos,https://datos.siarh.gob.bo/biblioteca/index/?accion=itemDescarga&id=828#page=41
+10,Tipuana tipu,Dendrica · Brasil,https://dendrica.com/especies/tipuana-tipu/
+11,Fraxinus excelsior,Kew · POWO,https://powo.science.kew.org/taxon/609009-1
+11,Fraxinus excelsior,JRC · European Atlas of Forest Tree Species,https://forest.jrc.ec.europa.eu/media/atlas/Fraxinus_excelsior.pdf#page=1
+11,Fraxinus excelsior,"Caudullo et al. · Atlas, v. 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+12,Liquidambar styraciflua,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A430718-1
+12,Liquidambar styraciflua,USDA · Sweetgum,https://research.fs.usda.gov/silvics/sweetgum
+12,Liquidambar styraciflua,Little · USDA/USFS,https://research.fs.usda.gov/feis/treedistributionmaps
+12,Liquidambar styraciflua,Vectores · USTreeAtlas,https://github.com/wpetry/USTreeAtlas
+12,Liquidambar styraciflua,INEGI · Bosque mesófilo de montaña,https://internet.contenidos.inegi.org.mx/contenidos/Productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825092030.pdf#page=39
+13,Acer negundo,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A781412-1
+13,Acer negundo,USDA · Boxelder,https://research.fs.usda.gov/silvics/boxelder
+13,Acer negundo,Little · USDA/USFS,https://research.fs.usda.gov/feis/treedistributionmaps
+13,Acer negundo,Vectores · USTreeAtlas,https://github.com/wpetry/USTreeAtlas
+13,Acer negundo,Flora del Valle de México,https://www.biodiversidad.gob.mx/publicaciones/librosDig/pdf/Flora_del_Valle_de_Mx1.pdf#page=389
+14,Syagrus romanzoffiana,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A246966-2
+14,Syagrus romanzoffiana,"Capdet · UBA, distribución argentina",https://bibliotecadigital.exactas.uba.ar/download/tesis/tesis_n5309_Capdet.pdf#page=18
+14,Syagrus romanzoffiana,PBA · Nativas costeras,https://www.ambiente.gba.gob.ar/pdfs/004_edamb_cuadernillo_nativascosteras_Abril24.pdf#page=19
+14,Syagrus romanzoffiana,Brasil · CNCFlora,https://proflora.jbrj.gov.br/html/Syagrus%20romanzoffiana_2012.html
+14,Syagrus romanzoffiana,El Delta bonaerense,https://www.bfa.fcnym.unlp.edu.ar/catalogo/doc_num.php?explnum_id=3741#page=359
+14,Syagrus romanzoffiana,Acosta y Román · Límite austral prehispánico,https://www.anchietano.unisinos.br/publicacoes/antropologia/volumes/070/006%20-%20Acosta%20e%20Roman.pdf#page=4
+15,Robinia pseudoacacia,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30034699-2
+15,Robinia pseudoacacia,USDA · Black locust,https://research.fs.usda.gov/silvics/black-locust
+15,Robinia pseudoacacia,Little · USDA/USFS,https://research.fs.usda.gov/feis/treedistributionmaps
+15,Robinia pseudoacacia,Vectores · USTreeAtlas,https://github.com/wpetry/USTreeAtlas
+16,Styphnolobium japonicum,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1119529-2
+16,Styphnolobium japonicum,Hirons y Sjöman · Guía de especies,https://www.csla-aapc.ca/sites/csla-aapc.ca/files/hirons-and-sjoman-2019-tree-species-selection-for-green-infrastructure-v13.pdf#page=313
+16,Styphnolobium japonicum,USDA · GRIN,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=314715
+17,Tilia cordata,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A835277-1
+17,Tilia cordata,EUFORGEN,https://www.euforgen.org/species/tilia-cordata/
+17,Tilia cordata,"Caudullo et al. · Atlas, v. 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+18,Persea americana,Kew · POWO,https://powo.science.kew.org/taxon/325643-2
+18,Persea americana,Texas A&M · Genómica de paltos silvestres,https://oaktrust.library.tamu.edu/items/de5e8d58-863c-43c0-ab84-07f0d483f431
+18,Persea americana,BGCI · Árboles de bosque nublado de México,https://www.bgci.org/files/Worldwide/Publications/redlistmexicancloudforesttrees.pdf#page=48
+19,Ceiba speciosa,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1005661-1
+19,Ceiba speciosa,"Boletín de la Sociedad Argentina de Botánica 53(2), p. 302",https://botanicaargentina.org.ar/wp-content/uploads/2018/04/BoletinSAB532junio-completoFinal.pdf#page=156
+19,Ceiba speciosa,GCBA · Palo borracho,https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/arbolpedia/vivero/palo-borracho-rosado
+20,Citrus limon,Kew · Citrus × limon,https://powo.science.kew.org/taxon/60454758-2
+20,Citrus limon,Wu et al. (2018) · Genómica de Citrus,https://www.nature.com/articles/nature25447
+20,Citrus limon,Genoma del limonero (2023),https://academic.oup.com/hr/article/10/4/uhad020/7036636
+20,Citrus limon,Kew · C. medica,https://powo.science.kew.org/taxon/59603-2
+20,Citrus limon,Kew · C. maxima,https://powo.science.kew.org/taxon/30075266-2
+20,Citrus limon,Kew · C. reticulata,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A772038-1
+21,Ailanthus altissima,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A813521-1
+21,Ailanthus altissima,USDA · FEIS,https://research.fs.usda.gov/feis/species-reviews/ailalt
+21,Ailanthus altissima,USDA · GRIN,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=2072
+22,Acer buergerianum,Kew · POWO,https://powo.science.kew.org/taxon/781244-1
+22,Acer buergerianum,Trees and Shrubs Online,https://www.treesandshrubsonline.org/articles/acer/acer-buergerianum/
+23,Bauhinia forficata,Kew · POWO,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A481315-1
+23,Bauhinia forficata,Flora del Cono Sur · subsp. pruinosa,https://app.floraargentina.edu.ar/new-app/cono-sur/especie.php?id=1824&origen=externo
+23,Bauhinia forficata,Flora do Brasil · subsp. forficata,https://monografiasfloradobrasil.jbrj.gov.br/bauhinia.pdf#page=35
+23,Bauhinia forficata,GCBA · Pata de vaca,https://buenosaires.gob.ar/gcaba_historico/noticias/bauhinia-forficata-subsp-pruinosa
+24,Acer saccharinum,USDA · Silver maple,https://research.fs.usda.gov/silvics/silver-maple
+24,Acer saccharinum,Atlas de Little · Vectores,https://github.com/wpetry/USTreeAtlas
+25,Handroanthus impetiginosus,Kew · Handroanthus impetiginosus,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A117330-2
+25,Handroanthus impetiginosus,Collevatti et al. · Poblaciones sudamericanas,https://www.nature.com/articles/s41437-019-0188-0.pdf#page=4
+26,Eriobotrya japonica,Kew · Eriobotrya japonica,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A724793-1
+26,Eriobotrya japonica,Poblaciones silvestres · Genómica del níspero,https://pmc.ncbi.nlm.nih.gov/articles/PMC5420408/
+27,Populus deltoides,USDA · Eastern cottonwood,https://research.fs.usda.gov/silvics/eastern-cottonwood
+27,Populus deltoides,USDA · Plains cottonwood,https://research.fs.usda.gov/silvics/plains-cottonwood
+27,Populus deltoides,Atlas de Little · Vectores,https://github.com/wpetry/USTreeAtlas
+28,Callistemon citrinus,Kew · Melaleuca citrina,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77108602-1
+28,Callistemon citrinus,PlantNET · Nueva Gales del Sur,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Callistemon~citrinus&page=nswfl
+28,Callistemon citrinus,VicFlora · Victoria,https://vicflora.rbg.vic.gov.au/flora/taxon/854224ac-ba1d-4020-9fed-e483a7d22cbb
+29,Albizia julibrissin,Kew · Albizia julibrissin,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A473275-1
+29,Albizia julibrissin,Flora of China · Cultivo,https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200011875
+30,Acacia visco,Kew · Parasenegalia visco,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77175804-1
+30,Acacia visco,Valles interandinos · Flora boliviana,https://cebem.org/boletin/2022/giz_64/Anexo_2_Guia_Plantas_Forrajeras_Meliferas.pdf#page=109
+30,Acacia visco,GCBA · Viscote,https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/arbopedia/especies-mas-frecuentes/viscote
+31,Morus alba,Kew · Morus alba,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30051955-2
+31,Morus alba,USDA GRIN · Morus alba,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=24607
+32,Hibiscus syriacus,Kew · Hibiscus syriacus,https://powo.science.kew.org/taxon/560890-1
+32,Hibiscus syriacus,USDA GRIN · H. syriacus,https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=19094
+33,Casuarina cunninghamiana,PlantNET · Casuarina,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Casuarina~cunninghamiana&page=nswfl&showsyn=
+33,Casuarina cunninghamiana,Kew · Casuarina cunninghamiana Miq.,https://powo.science.kew.org/taxon/159845-1
+34,Populus alba,Kew · Populus alba L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A776573-1
+34,Populus alba,Populus alba - EUFORGEN European forest genetic resourc,https://www.euforgen.org/species/populus-alba/
+34,Populus alba,"Caudullo et al. · Cartografía, versión 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+35,Erythrina crista-galli,Kew · Erythrina crista-galli L.,https://powo.science.kew.org/taxon/494400-1
+35,Erythrina crista-galli,Ficha botánica del ceibo,https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/12692/INTA_CRBsAsNorte_EEASanPedro_Gutierrez_R-et-al_Ficha_nativa_Seibo.pdf?isAllowed=y&sequence=2#page=1
+36,Populus nigra,Populus nigra - EUFORGEN European forest genetic resour,https://www.euforgen.org/species/populus-nigra/
+36,Populus nigra,Kew · Populus nigra L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A776790-1
+36,Populus nigra,"Caudullo et al. · Cartografía, versión 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+37,Phoenix canariensis,Kew · Phoenix canariensis H.Wildpret,https://powo.science.kew.org/taxon/668909-1
+38,Cupressus sempervirens,Kew · Cupressus sempervirens L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A261974-1
+38,Cupressus sempervirens,Atlas europeo de árboles forestales,https://forest.jrc.ec.europa.eu/media/atlas/Cupressus_sempervirens.pdf#page=1
+38,Cupressus sempervirens,"Caudullo et al. · Cartografía, versión 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+39,Tecoma stans,Kew · Tecoma stans (L.) Juss. ex Kunth,https://powo.science.kew.org/taxon/111284-1
+39,Tecoma stans,USDA · Tecoma stans,https://data.fs.usda.gov/research/pubs/iitf/iitf_gtr026.pdf#page=771
+39,Tecoma stans,SEDEMA · Catálogo de especies nativas,https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/Catalogo%20Especies%20Nativas%202021%2013.10.2021.pdf#page=245
+40,Nerium oleander,Kew · Nerium oleander L.,https://powo.science.kew.org/taxon/80460-1
+40,Nerium oleander,Herbari Virtual del Mediterrani,https://herbarivirtual.uib.es/en/general/895/especie/adelfa
+40,Nerium oleander,MITECO · Distribución y ecología,https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/publicaciones/Semillas%20-%20Fichas%20de%20especies%20L-O_tcm30-100339.pdf#page=68
+41,Ginkgo biloba,Tang et al. (2012) · Dalou,https://pubmed.ncbi.nlm.nih.gov/22847538/
+42,Hibiscus × rosa-sinensis,Kew · Hibiscus × rosa-sinensis L.,https://powo.science.kew.org/taxon/560756-1
+42,Hibiscus × rosa-sinensis,Origen del hibisco · estudio molecular,https://researchers.mq.edu.au/en/publications/pacific-species-of-ihibiscus-isect-ililibiscus-imalvaceae-4-the-o/
+42,Hibiscus × rosa-sinensis,Kew · Hibiscus kaute L.A.J.Thomson & Butaud,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A3310315-4
+42,Hibiscus × rosa-sinensis,Kew · Hibiscus cooperi J.Veitch f.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A560124-1
+43,Ficus elastica,Kew · Ficus elastica Roxb. ex Hornem.,https://powo.science.kew.org/taxon/60458499-2
+44,Prunus cerasifera,Kew · Prunus cerasifera Ehrh.,https://powo.science.kew.org/taxon/729568-1
+45,Peltophorum dubium,Ibirapitá o Caña fístula | Buenos Aires Ciudad,https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/arbopedia/especies-mas-frecuentes/ibirapita-o-cana-fistula
+45,Peltophorum dubium,Kew · Peltophorum dubium (Spreng.) Taub.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A187026-2
+46,Callistemon rigidus,PlantNET · Callistemon,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Callistemon~rigidus&page=nswfl
+46,Callistemon rigidus,Callistemon rigidus | Australian Plants Society,https://resources.austplants.com.au/plant/callistemon-rigidus/
+47,Photinia × fraseri,NC State · Photinia,https://plants.ces.ncsu.edu/plants/photinia-x-fraseri/common-name/frasers-photinia/
+47,Photinia × fraseri,Kew · Photinia glabra (Thunb.) Pépin,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A727386-1
+47,Photinia × fraseri,Kew · Photinia serratifolia (Desf.) Kalkman,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A727448-1
+48,Phytolacca dioica,Phytolacca dioica · Flora del Cono Sur,https://app.floraargentina.edu.ar/cono-sur/especie.php?id=25576
+48,Phytolacca dioica,Kew · Phytolacca dioica L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A676348-1
+49,Salix babylonica,Kew · Salix babylonica L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A777133-1
+50,Populus × canadensis,Kew · Populus × canadensis Moench,https://powo.science.kew.org/taxon/776622-1
+50,Populus × canadensis,Álamos híbridos,https://www.floramontiberica.org/FM/089/Flora_Montib_089_057-066_2024.pdf#page=5
+50,Populus × canadensis,USDA · Eastern cottonwood,https://research.fs.usda.gov/silvics/eastern-cottonwood
+50,Populus × canadensis,USDA · Plains cottonwood,https://research.fs.usda.gov/silvics/plains-cottonwood
+50,Populus × canadensis,Atlas de Little · Vectores,https://github.com/wpetry/USTreeAtlas
+50,Populus × canadensis,Populus nigra - EUFORGEN European forest genetic resour,https://www.euforgen.org/species/populus-nigra/
+50,Populus × canadensis,Kew · Populus nigra L.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A776790-1
+50,Populus × canadensis,"Caudullo et al. · Cartografía, versión 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+51,Tilia platyphyllos,Tilia platyphyllos - EUFORGEN European forest genetic r,https://www.euforgen.org/species/tilia-platyphyllos
+51,Tilia platyphyllos,Kew · Tilia platyphyllos Scop.,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A332109-2
+51,Tilia platyphyllos,"Caudullo et al. · Cartografía, versión 19",https://data.mendeley.com/datasets/hr5h2hcgg4/19
+53,Corymbia citriodora,Kew · Corymbia citriodora,https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A986336-1
+53,Corymbia citriodora,Queensland · Spotted gum,https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/spotted-gum
+53,Corymbia citriodora,EUCLID · C. citriodora,https://apps.lucidcentral.org/euclid/pdf/entities/corymbia_citriodora.pdf#page=2
+54,Eucalyptus botryoides,"Eurobodalla Shire · NGH, 2007, § 3.7",https://www.esc.nsw.gov.au/__data/assets/pdf_file/0020/210692/NGH-Report-2007.pdf#page=20
+54,Eucalyptus botryoides,EUCLID · E. botryoides,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_botryoides.pdf#page=2
+54,Eucalyptus botryoides,PlantNET · E. botryoides,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Eucalyptus~botryoides&page=nswfl&showsyn=
+55,Eucalyptus camaldulensis,"NSW · River red gum, Hunter",https://www.environment.nsw.gov.au/news/genetically-diverse-seeds-restore-rare-river-red-gum-population
+55,Eucalyptus camaldulensis,"NSW · Hunter River red gum, informe técnico",https://www.climatechange.environment.nsw.gov.au/sites/default/files/2025-10/HunterRiverRedGum-Eucalyptuscamaldulensis-report.pdf#page=15
+55,Eucalyptus camaldulensis,"NSW · Wagga Wagga, vegetación",https://www.environment.nsw.gov.au/sites/default/files/2024-02/wagga-wagga-biodiversity-certification-0937.pdf#page=11
+55,Eucalyptus camaldulensis,Parks Victoria · Bosques de Barmah,https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/conservation-and-science/feral-horse-survey-reports/barmah-horse-survey-report-2021-final.pdf?rev=417a12f8b3f241789c5746b136288991#page=3
+55,Eucalyptus camaldulensis,"EUCLID · E. camaldulensis, siete subespecies",https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_camaldulensis_subsp._camaldulensis.pdf#page=3
+55,Eucalyptus camaldulensis,Parks Victoria · Barmah National Park,https://www.parks.vic.gov.au/places-to-see/parks/barmah-national-park
+56,Eucalyptus cinerea,NSW · Mundoonen Nature Reserve,https://www.environment.nsw.gov.au/sites/default/files/mundoonen-nature-reserve-plan-of-management-050675.pdf#page=12
+56,Eucalyptus cinerea,PlantNET · E. cinerea,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Eucalyptus~cinerea&page=nswfl&showsyn=
+56,Eucalyptus cinerea,VicFlora · E. cinerea subsp. victoriensis,https://vicflora.rbg.vic.gov.au/flora/taxon/44af3a7e-ae08-40c9-be31-e9da8886de11
+56,Eucalyptus cinerea,EUCLID · E. cinerea subsp. triplex,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_cinerea_subsp._triplex.pdf#page=1
+57,Eucalyptus globulus,VicFlora · E. globulus subsp. bicostata,https://vicflora.rbg.vic.gov.au/flora/taxon/bee23fee-60b5-4830-8d72-b3b796a28876
+57,Eucalyptus globulus,VicFlora · E. globulus subsp. globulus,https://vicflora.rbg.vic.gov.au/flora/taxon/31b2d5b0-23f9-47a6-bb36-0a7bab28e659
+57,Eucalyptus globulus,Victoria · Evaluación de E. globulus subsp. globulus,https://bio-prd-naturekit-public-data.s3.ap-southeast-2.amazonaws.com/species_assessments/Eucalyptus_globulus_subsp_globulus_504491.pdf#page=2
+57,Eucalyptus globulus,"EUCLID · E. globulus, cuatro subespecies",https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_globulus_subsp._globulus.pdf#page=2
+57,Eucalyptus globulus,Parks Tasmania · Blue gum,https://parks.tas.gov.au/discovery-and-learning/plants/blue-gum
+58,Eucalyptus grandis,EUCLID · E. grandis,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_grandis.pdf#page=1
+59,Eucalyptus robusta,"Eurobodalla Shire · NGH, 2007, § 3.7",https://www.esc.nsw.gov.au/__data/assets/pdf_file/0020/210692/NGH-Report-2007.pdf#page=20
+59,Eucalyptus robusta,PlantNET · E. robusta,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Eucalyptus~robusta&page=nswfl&showsyn=
+59,Eucalyptus robusta,EUCLID · E. robusta,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_robusta.pdf#page=1
+60,Eucalyptus saligna,PlantNET · E. saligna,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~saligna&page=nswfl
+60,Eucalyptus saligna,EUCLID · E. saligna,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_saligna.pdf#page=1
+60,Eucalyptus saligna,Plants of South Eastern NSW · E. saligna,https://apps.lucidcentral.org/plants_se_nsw/pdf/entities/eucalyptus_saligna.pdf#page=2
+60,Eucalyptus saligna,VicFlora · E. saligna,https://vicflora.rbg.vic.gov.au/flora/taxon/dac630fe-ad6d-475c-9a49-920a137b436b
+61,Eucalyptus sideroxylon,EUCLID · E. sideroxylon,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_sideroxylon.pdf#page=2
+61,Eucalyptus sideroxylon,NSW · Ironbark ridges and associated lands,https://www.environment.nsw.gov.au/-/media/OEH/Corporate-Site/Documents/Land-and-soil/review-of-literature-on-ironbark-ridges-and-associated-lands.pdf#page=12
+61,Eucalyptus sideroxylon,VicFlora · E. sideroxylon,https://vicflora.rbg.vic.gov.au/flora/taxon/018f3a83-d75d-42da-8047-faf278a3cbbe
+62,Eucalyptus tereticornis,EUCLID · E. tereticornis,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_tereticornis_subsp._tereticornis.pdf#page=2
+62,Eucalyptus tereticornis,PlantNET · E. tereticornis,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~tereticornis&page=nswfl
+62,Eucalyptus tereticornis,NSW · Belford National Park,https://www.environment.nsw.gov.au/sites/default/files/belford-national-park-plan-of-management-110005.pdf#page=15
+62,Eucalyptus tereticornis,"FAO · Srivastava, Eucalypts in Papua New Guinea",https://www.fao.org/4/AC772E/ac772e0i.htm
+62,Eucalyptus tereticornis,VicFlora · E. tereticornis,https://vicflora.rbg.vic.gov.au/flora/taxon/48adbda9-38bf-447b-90d5-00c9eac161b3
+63,Eucalyptus viminalis,VicFlora · E. viminalis subsp. viminalis,https://vicflora.rbg.vic.gov.au/flora/taxon/f1c8ed2d-3d62-4750-ad6e-a16c746a2eed
+63,Eucalyptus viminalis,VicFlora · E. viminalis subsp. pryoriana,https://vicflora.rbg.vic.gov.au/flora/taxon/b1874c17-804a-4d14-be6e-825d978a219a
+63,Eucalyptus viminalis,EUCLID · E. viminalis,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_viminalis_subsp._viminalis.pdf#page=1
+63,Eucalyptus viminalis,PlantNET · E. viminalis,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~viminalis&page=nswfl
+52,Eucalyptus sp.,"GCBA · Parque Avellaneda, Rieles de Patrimonio, pp. 36–37",https://buenosaires.gob.ar/areas/cultura/cpphc/archivos/libros/cuaderno_parque_avellaneda.pdf#page=20
+52,Eucalyptus sp.,PlantNET · E. crebra,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Eucalyptus~crebra&page=nswfl&showsyn=
+52,Eucalyptus sp.,"Eurobodalla Shire · NGH, 2007, § 3.7",https://www.esc.nsw.gov.au/__data/assets/pdf_file/0020/210692/NGH-Report-2007.pdf#page=20
+52,Eucalyptus sp.,PlantNET · E. robusta,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Eucalyptus~robusta&page=nswfl&showsyn=
+52,Eucalyptus sp.,EUCLID · E. robusta,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_robusta.pdf#page=1
+52,Eucalyptus sp.,PlantNET · E. saligna,https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~saligna&page=nswfl
+52,Eucalyptus sp.,EUCLID · E. saligna,https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_saligna.pdf#page=1
+52,Eucalyptus sp.,Plants of South Eastern NSW · E. saligna,https://apps.lucidcentral.org/plants_se_nsw/pdf/entities/eucalyptus_saligna.pdf#page=2
+52,Eucalyptus sp.,NSW · Belford National Park,https://www.environment.nsw.gov.au/sites/default/files/belford-national-park-plan-of-management-110005.pdf#page=15
+52,Eucalyptus sp.,"EUCLID · E. globulus, cuatro subespecies",https://apps.lucidcentral.org/euclid/pdf/entities/eucalyptus_globulus_subsp._globulus.pdf#page=2
