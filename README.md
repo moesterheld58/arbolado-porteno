@@ -27,6 +27,10 @@ GitHub Pages puede servir el contenido directamente desde la raíz de la rama pr
 
 Para reproducir los cálculos, consultá el archivo LEEME.md de cada paquete. Algunos pasos de extracción geográfica requieren los insumos externos indicados allí. El código aplica los criterios de inclusión que se explican en Métodos.
 
-## Créditos
+## Licencias y atribuciones
 
-Consultá «Datos, código y fuentes» y los epígrafes de las imágenes para ver los créditos y las condiciones de uso de cada material. Los conjuntos de datos, las figuras y las tipografías conservan sus respectivas licencias. Algunos insumos tienen restricciones de uso comercial.
+Los textos, el esquema metodológico y los resultados originales de Martín Oesterheld se ofrecen bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Podés compartirlos y adaptarlos, incluso con fines comerciales, con atribución, enlace a la fuente y la licencia e indicación de los cambios.
+
+**Cita sugerida** · Oesterheld, Martín (2026). *Arbolado porteño. El origen de los árboles de Buenos Aires*. Facultad de Agronomía, Universidad de Buenos Aires. [Proyecto y materiales](https://github.com/moesterheld58/arbolado-porteno).
+
+Consultá [LICENCIAS.md](LICENCIAS.md) y la guía de cada ZIP antes de redistribuir los archivos. Los materiales de terceros conservan sus condiciones. Algunos registros de GBIF admiten solo usos no comerciales. La figura del relieve se puede compartir con atribución, sin modificaciones y con fines no comerciales. El código queda fuera de la licencia de los resultados.
