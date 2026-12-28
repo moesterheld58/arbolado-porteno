@@ -79,24 +79,74 @@ function kind(){
  $('pairs').hidden=!dist;$('tax').required=$('eco').required=dist
 }
 $('kind').onchange=kind;$('tax').onchange=lineages;$('lin').onchange=$('eco').onchange=verdict
-function feedback(type,j=0,i=0,k=0){
+function feedback(type,j=0,i=0,k=0,context=''){
+ commentContext=context;
+ $('localDraft').open=!acceptingFeedback;
  $('entry').reset();$('thanks').hidden=true;$('entry').hidden=false;$('problem').textContent=''
  $('kind').value=type;$('tax').value=j||'';$('eco').value=i||'';kind();lineages();if(k)$('lin').value=k;verdict()
- $('contribute').showModal();$('contribute').scrollTop=0
+ refreshFeedback();$('contribute').showModal();$('contribute').scrollTop=0
 }
-document.querySelectorAll('[data-contrib]').forEach(b=>b.onclick=()=>feedback(b.dataset.contrib))
-$('regNote').onclick=()=>feedback('Distribución',scope(),current)
+document.querySelectorAll('[data-contrib]').forEach(b=>b.onclick=()=>{
+ let type=b.dataset.contrib;
+ if(type==='Comentario general'){
+  const page=document.querySelector('.screen:not([hidden])')?.id;
+  type=({ia:'Investigación con IA',metodos:'Métodos',escala:'Escala local',robustez:'Robustez',ficha:'Taxonomía y censo'})[page]||type;
+  if(page==='ficha')return feedback(type,+$('focus').value);
+  if(page==='robustez')return $('scenarioNote').click();
+  if(page==='escala')return $('localNote').click();
+ }
+ feedback(type);
+})
+$('regNote').onclick=()=>feedback('Distribución',scope(),current,0,'Inventario · '+$('universe').textContent)
 $('taxNote').onclick=()=>feedback('Distribución',+$('focus').value)
 
 function node(parent,tag,content){const el=document.createElement(tag);el.textContent=content;parent.append(el);return el}
-// Canal de aportes de la copia estática. El visitante revisa el mensaje antes de enviarlo.
-$('guidance').textContent='Podés preparar una observación y guardarla para compartirla más adelante. Esta versión no recibe ni publica comentarios.';
+// Activar solamente después de abrir la recepción del formulario en Google.
+const acceptingFeedback=false;
+const responseForm='https://docs.google.com/forms/d/e/1FAIpQLScO_p4ynNiK8IYp7vC9uCb8rZkyMcPnvZyMzSDeDTxjadFiyA/viewform';
+const fields={"topic":617332054,"taxon":818106608,"lineage":844960609,"region":1341987181,"decision":1122329060,"proposal":1137666521,"context":200955151};
+let commentContext='';
+function contextText(){
+ const tax=$('kind').value==='Taxonomía y censo'?S[+$('tax').value]?.name:'';
+ return ['Arbolado porteño · Mapa 4',tax,commentContext].filter(Boolean).join(' · ');
+}
+function feedbackURL(){
+ const url=new URL(responseForm),topic=$('kind').value;
+ const put=(key,v)=>{if(v)url.searchParams.set('entry.'+fields[key],v)};
+ url.searchParams.set('usp','pp_url');
+ put('topic',topic);
+ if(topic==='Distribución'){
+  const j=+$('tax').value,i=+$('eco').value;
+  put('taxon',S[j]?.name);
+  if(S[j]?.parts.length>1)put('lineage',$('lin').selectedOptions[0]?.text);
+  if(i)put('region',$('eco').selectedOptions[0].text);
+  if(i&&j)put('decision',$('verdict').textContent);
+  put('proposal',$('proposal').value);
+ }
+ put('context',contextText());
+ // Solo se transmiten datos científicos públicos. El comentario y los
+ // datos de contacto se escriben en Forms, nunca en los parámetros del enlace.
+ if(topic==='Distribución'&&url.href.length>1850)put('decision',$('verdict').textContent.split(' · ').slice(0,2).join(' · '));
+ if(url.href.length>1850)put('context',contextText().slice(0,230)+'…');
+ return url.href;
+}
+function refreshFeedback(){
+ $('originInfo').hidden=!commentContext;
+ $('originInfo').textContent=commentContext;
+ $('toForms').hidden=!acceptingFeedback;
+ if(acceptingFeedback)$('toForms').href=feedbackURL();
+}
+for(const id of ['kind','tax','eco','lin','proposal'])$(id).addEventListener('change',refreshFeedback);
+$('guidance').textContent=acceptingFeedback?
+ 'Revisá los datos y continuá en Google Forms para escribir y enviar tu comentario. Tu nombre y correo son opcionales. Las respuestas son privadas.':
+ 'El formulario todavía no recibe respuestas. Podés preparar una observación y descargarla para compartirla más adelante.';
+$('localDraft').querySelector('p').hidden=!acceptingFeedback;
 function buildComment(){
  const form=$('entry'),f=new FormData(form),type=$('kind').value;
  const dist=type==='Distribución';
  const tax=$('detailFields').hidden?'':S[+$('tax').value]?.name||'';
  const heading=[type,tax,dist?$('eco').selectedOptions[0]?.text:''].filter(Boolean).join(' · ');
- const body=['Arbolado porteño · Mapa 4',heading];
+ const body=['Arbolado porteño · Mapa 4',heading];if(commentContext)body.push(commentContext);
  if(dist)body.push('Linaje · '+$('lin').selectedOptions[0].text,'Dictamen · '+$('verdict').textContent,'Propuesta · '+$('proposal').value);
  body.push('',f.get('argumento').trim());
  if(f.get('fuente').trim())body.push('','Fuente · '+f.get('fuente').trim());

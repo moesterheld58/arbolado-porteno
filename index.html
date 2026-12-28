@@ -6,9 +6,9 @@
 <link rel="preload" href="./newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./jacarandas.webp" as="image">
 <link href="./base.css" rel="stylesheet"><link href="./estudio.css?v=7" rel="stylesheet">
-<script src="./atlas.js?v=5" defer></script><script src="./sitio.js?v=28" defer></script>
+<script src="./atlas.js?v=5" defer></script><script src="./sitio.js?v=29" defer></script>
 
-<link rel="stylesheet" href="./robustez.css?v=6"><script defer src="./hipotesis.js?v=5"></script><script defer src="./robustez.js?v=5"></script>
+<link rel="stylesheet" href="./robustez.css?v=6"><script defer src="./hipotesis.js?v=5"></script><script defer src="./robustez.js?v=6"></script>
 
 <link href="./portada.css?v=6" rel="stylesheet">
 </head><body>
@@ -315,19 +315,23 @@
 <dialog id="contribute" aria-labelledby="fgTitle"><div class="dhead"><h2 id="fgTitle">Preparar un comentario</h2><button data-close aria-label="Cerrar">×</button></div>
 <form id="entry">
 <p><span id="guidance">Podés preparar una observación o proponer un cambio. El aporte no modifica el mapa.</span></p>
-<label>Tema<select name="tipo" id="kind"><option>Distribución</option><option>Taxonomía y censo</option><option>Métodos</option><option>Investigación con IA</option><option>Comentario general</option></select></label>
+<label>Tema<select name="tipo" id="kind"><option>Distribución</option><option>Taxonomía y censo</option><option>Métodos</option><option>Robustez</option><option>Escala local</option><option>Investigación con IA</option><option>Comentario general</option></select></label>
 <div id="detailFields"><label>Taxón<select id="tax"></select></label>
 <div id="pairs"><label id="lineage">Linaje<select id="lin"></select></label>
 <label>Ecorregión<select id="eco"></select></label>
 <div class="example" id="verdict"></div>
 <label>Propuesta<select id="proposal"><option>Revisar la asignación</option><option>Incluir</option><option>Excluir</option><option>Considerar dudosa</option><option>Agregar una referencia</option></select></label></div></div>
+<p class="fine" id="originInfo" hidden></p>
+<a id="toForms" class="action" target="_blank" rel="noopener noreferrer" hidden>Continuar en Google Forms</a>
+<details id="localDraft"><summary>Preparar un borrador sin conexión</summary>
+<p class="fine">Este texto se guarda solo si lo descargás. Para enviarlo, copialo y pegalo en el formulario.</p>
 <label>Comentario o fundamento<textarea required name="argumento" minlength="3" maxlength="4000" rows="4" placeholder="¿Qué observaste y qué sugerís revisar?"></textarea></label>
 <label>Fuente o enlace (opcional)<input name="fuente" maxlength="1000"></label>
 <div id="problem" role="alert"></div>
 <div style="display:flex;flex-wrap:wrap;gap:.6rem">
 <button class="action" type="submit">Revisar texto</button>
 <button id="saveText" class="secondary" type="button">Descargar texto</button></div>
-</form>
+</details></form>
 <div id="thanks" hidden>
 <p id="nextStep"></p>
 <label>Texto de tu aporte<textarea id="summaryText" rows="8" readonly></textarea></label>

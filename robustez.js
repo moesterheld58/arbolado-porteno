@@ -69,9 +69,7 @@ document.querySelectorAll('[data-test]').forEach(b=>b.onclick=()=>{
 });
 $('showPampa').onclick=()=>go('pampa');
 function commentOn(subject){
- feedback('Métodos');
- const box=$('entry').elements.argumento;
- box.value=subject+'\n';box.focus();box.setSelectionRange(box.value.length,box.value.length);
+ feedback(subject.startsWith('Robustez')?'Robustez':'Escala local',0,0,0,subject);
 }
 $('scenarioNote').onclick=()=>commentOn('Robustez · '+names[mode]+' · '+$('universe').textContent+' · '+$('scope').selectedOptions[0].text+(current?' · '+D[current][0]:'')+' · '+toggles.filter(k=>k==='hyb'?!$(k).checked:$(k).checked).map(k=>$(k).parentElement.textContent.trim().replace('Incluir','Excluir')).join(', ')+' · Plátano y tilo (% norteamericano) '+$('plane').value+' / '+$('lime').value);
 
